@@ -1,0 +1,620 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails de la tenue | AFRIK STYLE</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FAF8F3;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold {
+            color: #C49A50;
+        }
+
+        .bg-green {
+            background: #123B32;
+        }
+
+        .product-image {
+            transition: transform .5s ease;
+        }
+
+        .product-image:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="text-2xl font-bold text-[#123B32]">
+            SUNU<span class="text-[#C49A50]">.</span>DRESSING
+        </a>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+            <a href="../index.html" class="hover:text-[#C49A50]">
+                Accueil
+            </a>
+            <a href="/mon-projet-tailwind/pages/a-propos.html" class="hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="hover:text-[#C49A50]">
+                Contact
+            </a>
+
+           
+
+        </div>
+
+        <!-- ACTIONS DESKTOP -->
+        <div class="hidden md:flex items-center gap-4">
+
+            <a href="connexion.html"
+               class="text-[#123B32] font-semibold">
+                Connexion
+            </a>
+
+            <a href="catalogue.html"
+               class="bg-[#123B32] text-white px-5 py-3 rounded-lg hover:bg-[#C49A50] transition">
+                Réserver
+            </a>
+
+        </div>
+
+        <!-- BOUTON HAMBURGER -->
+        <button
+            id="menuBtn"
+            class="md:hidden text-[#123B32] p-2"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+
+            <svg id="menuIcon"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="w-7 h-7"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="2">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M4 6h16M4 12h16M4 18h16"/>
+
+            </svg>
+
+        </button>
+
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div id="mobileMenu"
+         class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-5">
+
+        <div class="flex flex-col gap-5 text-sm font-medium">
+
+            <a href="../index.html" class="mobile-link hover:text-[#C49A50]">
+                Accueil
+            </a>
+
+             <a href="/mon-projet-tailwind/pages/a-propos.html" class="mobile-link hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="mobile-link hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="mobile-link hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="mobile-link hover:text-[#C49A50]">
+                Contact
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/faq.html" class="mobile-link hover:text-[#C49A50]">
+                FAQ
+            </a>
+
+            <hr>
+
+            <a href="/mon-projet-tailwind/pages/connexion.html" class="mobile-link text-[#123B32]">
+                Connexion
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html"
+               class="mobile-link bg-[#123B32] text-white text-center py-3 rounded-lg">
+                Réserver une tenue
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- FIL D'ARIANE -->
+<section class="max-w-7xl mx-auto px-5 pt-8">
+    <div class="text-sm text-gray-500">
+        <a href="../index.html" class="hover:text-[#C49A50]">Accueil</a>
+        <span class="mx-2">/</span>
+        <a href="catalogue.html" class="hover:text-[#C49A50]">Catalogue</a>
+        <span class="mx-2">/</span>
+        <span class="text-[#123B32] font-semibold">Détails</span>
+    </div>
+</section>
+
+
+<!-- CONTENU PRODUIT -->
+<main class="max-w-7xl mx-auto px-5 py-12">
+
+    <div id="productDetails">
+        <div class="text-center py-20">
+            <i class="fas fa-spinner fa-spin text-3xl text-[#C49A50]"></i>
+            <p class="mt-4 text-gray-500">Chargement de la tenue...</p>
+        </div>
+    </div>
+
+    <!-- PRODUITS SIMILAIRES -->
+    <section id="similarSection" class="mt-24 hidden">
+        <div class="text-center mb-10">
+            <p class="uppercase tracking-[3px] text-sm gold font-semibold">
+                Notre sélection
+            </p>
+            <h2 class="text-3xl md:text-4xl font-bold text-[#123B32] mt-3">
+                Vous aimerez également
+            </h2>
+        </div>
+
+        <div id="similarProducts"
+             class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
+        </div>
+    </section>
+
+</main>
+
+
+<!-- SECTION EDITORIALE -->
+<section class="bg-[#F1E5D0] py-16 px-5 mt-16">
+    <div class="max-w-4xl mx-auto text-center">
+        <p class="uppercase tracking-[3px] text-sm gold font-semibold">
+            AFRIK STYLE
+        </p>
+
+        <h2 class="text-3xl md:text-4xl text-[#123B32] font-bold mt-3">
+            L'élégance pour vos plus beaux événements
+        </h2>
+
+        <p class="text-gray-600 mt-5 leading-8">
+            Découvrez notre sélection de tenues élégantes pour vos mariages,
+            réceptions, soirées, galas et cérémonies. AFRIK STYLE vous accompagne
+            dans vos moments les plus importants.
+        </p>
+
+        <a href="catalogue.html"
+           class="inline-block mt-7 bg-[#123B32] text-white px-8 py-4 rounded-lg hover:bg-[#0b2923] transition">
+            Explorer le catalogue
+        </a>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-[#071D30] text-white pt-14 pb-8 px-5">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div>
+            <h2 class="text-2xl font-bold">
+                AFRIK <span class="text-[#C49A50]">STYLE</span>
+            </h2>
+
+            <p class="text-gray-300 mt-4 leading-7">
+                Votre élégance, notre priorité. Découvrez des tenues
+                modernes et raffinées pour toutes vos cérémonies.
+            </p>
+        </div>
+
+        <div>
+            <h3 class="text-xl font-semibold mb-4">Navigation</h3>
+
+            <div class="space-y-3 text-gray-300">
+                <a href="../index.html" class="block hover:text-[#C49A50]">Accueil</a>
+                <a href="catalogue.html" class="block hover:text-[#C49A50]">Catalogue</a>
+                <a href="a-propos.html" class="block hover:text-[#C49A50]">À propos</a>
+                <a href="contact.html" class="block hover:text-[#C49A50]">Contact</a>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-xl font-semibold mb-4">Contact</h3>
+
+            <p class="text-gray-300">
+                <i class="fab fa-whatsapp text-[#C49A50] mr-2"></i>
+                Réservation sur WhatsApp
+            </p>
+
+            <p class="text-gray-300 mt-3">
+                <i class="fas fa-envelope text-[#C49A50] mr-2"></i>
+                Contactez notre équipe
+            </p>
+        </div>
+
+    </div>
+
+    <div class="border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-400">
+        © 2026 AFRIK STYLE. Tous droits réservés.
+    </div>
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script src="../js/main.js"></script>
+
+<script>
+/* =====================================
+   CONFIGURATION WHATSAPP
+===================================== */
+
+// Remplace ce numéro par le numéro WhatsApp
+// de ton entreprise, avec l'indicatif 221.
+const numeroWhatsApp = "221708479983";
+
+
+/* =====================================
+   DONNÉES DES PRODUITS
+===================================== */
+
+const produits = [
+
+    // HOMMES
+    { id: 1, name: "Costume classique noir", category: "homme", price: 15000, occasion: "Mariage", desc: "Costume élégant pour les grandes cérémonies." },
+    { id: 2, name: "Smoking noir prestige", category: "homme", price: 20000, occasion: "Gala", desc: "Smoking raffiné pour une soirée élégante." },
+    { id: 3, name: "Costume bleu marine", category: "homme", price: 17000, occasion: "Réception", desc: "Une coupe élégante et moderne." },
+    { id: 4, name: "Smoking de cérémonie", category: "homme", price: 22000, occasion: "Gala", desc: "Une tenue distinguée pour vos événements." },
+    { id: 5, name: "Costume trois pièces", category: "homme", price: 20000, occasion: "Mariage", desc: "Un ensemble complet et élégant." },
+    { id: 6, name: "Costume élégant beige", category: "homme", price: 16000, occasion: "Réception", desc: "Un style moderne et raffiné." },
+    { id: 7, name: "Smoking noir ajusté", category: "homme", price: 22000, occasion: "Gala", desc: "Une silhouette élégante." },
+    { id: 8, name: "Costume gris cérémonie", category: "homme", price: 18000, occasion: "Mariage", desc: "Un classique revisité." },
+    { id: 9, name: "Costume de réception", category: "homme", price: 17000, occasion: "Réception", desc: "Une tenue adaptée aux grandes occasions." },
+    { id: 33, name: "Smoking moderne", category: "homme", price: 25000, occasion: "Gala", desc: "Une allure remarquable pour vos soirées." },
+    { id: 36, name: "Costume cérémonie premium", category: "homme", price: 25000, occasion: "Mariage", desc: "Un ensemble chic pour les moments importants." },
+
+    // FEMMES
+    { id: 10, name: "Robe de soirée élégante", category: "femme", price: 18000, occasion: "Soirée", desc: "Une robe élégante pour vos soirées." },
+    { id: 11, name: "Robe de gala longue", category: "femme", price: 25000, occasion: "Gala", desc: "Une silhouette raffinée et féminine." },
+    { id: 12, name: "Robe de réception", category: "femme", price: 20000, occasion: "Réception", desc: "Une tenue chic pour vos invitations." },
+    { id: 13, name: "Robe de mariage invitée", category: "femme", price: 22000, occasion: "Mariage", desc: "Une robe distinguée pour les cérémonies." },
+    { id: 14, name: "Robe de soirée moderne", category: "femme", price: 18000, occasion: "Soirée", desc: "Un style moderne et élégant." },
+    { id: 15, name: "Robe longue de gala", category: "femme", price: 25000, occasion: "Gala", desc: "Une robe pensée pour les grandes occasions." },
+    { id: 16, name: "Robe de baptême", category: "femme", price: 17000, occasion: "Baptême", desc: "Une tenue délicate et élégante." },
+    { id: 17, name: "Robe de cérémonie", category: "femme", price: 20000, occasion: "Mariage", desc: "Une robe pour vos moments précieux." },
+    { id: 18, name: "Robe chic de réception", category: "femme", price: 22000, occasion: "Réception", desc: "Une allure sophistiquée." },
+    { id: 34, name: "Robe de soirée prestige", category: "femme", price: 25000, occasion: "Gala", desc: "Une robe élégante pour vous démarquer." },
+
+    // COUPLES
+    { id: 19, name: "Ensemble couple élégant", category: "couple", price: 35000, occasion: "Mariage", desc: "Deux tenues coordonnées pour un mariage." },
+    { id: 20, name: "Ensemble couple cérémonie", category: "couple", price: 40000, occasion: "Réception", desc: "Une harmonie de styles pour deux." },
+    { id: 21, name: "Tenues de couple chic", category: "couple", price: 38000, occasion: "Gala", desc: "Un ensemble élégant pour vos soirées." },
+    { id: 22, name: "Ensemble couple mariage", category: "couple", price: 45000, occasion: "Mariage", desc: "Des tenues assorties pour célébrer ensemble." },
+    { id: 23, name: "Look couple réception", category: "couple", price: 35000, occasion: "Réception", desc: "Un duo raffiné pour vos invitations." },
+    { id: 24, name: "Ensemble couple prestige", category: "couple", price: 45000, occasion: "Gala", desc: "Une élégance partagée." },
+    { id: 35, name: "Tenues couple élégantes", category: "couple", price: 40000, occasion: "Mariage", desc: "Un ensemble harmonieux pour deux." },
+
+    // ENFANTS
+    { id: 25, name: "Costume enfant cérémonie", category: "enfant", price: 10000, occasion: "Mariage", desc: "Un costume élégant pour les enfants." },
+    { id: 26, name: "Robe enfant élégante", category: "enfant", price: 9000, occasion: "Baptême", desc: "Une robe délicate pour les cérémonies." },
+    { id: 27, name: "Ensemble enfant chic", category: "enfant", price: 10000, occasion: "Réception", desc: "Une tenue soignée pour les grandes occasions." },
+    { id: 28, name: "Robe enfant de fête", category: "enfant", price: 9000, occasion: "Mariage", desc: "Une robe élégante pour les petites invitées." },
+    { id: 29, name: "Costume enfant premium", category: "enfant", price: 12000, occasion: "Gala", desc: "Un ensemble raffiné pour les jeunes garçons." },
+    { id: 30, name: "Tenue enfant cérémonie", category: "enfant", price: 10000, occasion: "Baptême", desc: "Une tenue adaptée aux cérémonies." },
+    { id: 31, name: "Robe enfant réception", category: "enfant", price: 9000, occasion: "Réception", desc: "Une tenue élégante et confortable." },
+    { id: 32, name: "Ensemble enfant mariage", category: "enfant", price: 12000, occasion: "Mariage", desc: "Un ensemble pour les événements familiaux." }
+
+];
+
+
+/* =====================================
+   IMAGES DES PRODUITS
+===================================== */
+
+const imagesTenues = {
+
+    femme: [
+        "https://cdn.myikas.com/images/45146295-4e70-4c38-b21d-c3174d28fbe3/407c4499-351a-49b7-a076-152997764486/image_3840.webp",
+        "https://thezks.com/cdn/shop/articles/thezks-36-beden-abiye-elbise-rehberi-kapak_f1be9461-f95c-474f-8d3f-269fde5f03dc.jpg?v=1776419931"
+    ],
+
+    homme: [
+        "https://static.wixstatic.com/media/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png/v1/fill/w_667%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png",
+        "https://staglondon.com/cdn/shop/files/2_men_tuxedo_image.png?v=1745951795&width=3200"
+    ],
+
+    couple: [
+        "https://static.wixstatic.com/media/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png/v1/fill/w_980%2Ch_1470%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png"
+    ],
+
+    enfant: [
+        "https://cdn.shopify.com/s/files/1/0810/0354/4870/files/four_kids_in_fancy_cloths_for_banner_Canada.jpg?v=1774021994",
+        "https://www.aylinshops.com/cdn/shop/collections/9022a705161ff42b7879d88f1fd6d0e8_2421ed95-d3b5-47ed-9fe9-812f3fd9d3.png?v=1775670996"
+    ]
+
+};
+
+
+/* =====================================
+   ATTRIBUTION DES IMAGES
+===================================== */
+
+const compteurs = {
+    homme: 0,
+    femme: 0,
+    couple: 0,
+    enfant: 0
+};
+
+produits.forEach(produit => {
+    const images = imagesTenues[produit.category];
+    const index = compteurs[produit.category] % images.length;
+
+    produit.image = images[index];
+
+    compteurs[produit.category]++;
+});
+
+
+/* =====================================
+   RÉCUPÉRATION DU PRODUIT
+===================================== */
+
+const params = new URLSearchParams(window.location.search);
+const id = Number(params.get("id"));
+
+const produit = produits.find(p => p.id === id);
+
+const productDetails = document.getElementById("productDetails");
+const similarSection = document.getElementById("similarSection");
+const similarProducts = document.getElementById("similarProducts");
+
+
+/* =====================================
+   AFFICHAGE DU PRODUIT
+===================================== */
+
+if (!produit) {
+
+    productDetails.innerHTML = `
+        <div class="text-center py-20">
+            <i class="fas fa-exclamation-circle text-5xl text-[#C49A50]"></i>
+
+            <h1 class="text-3xl font-bold text-[#123B32] mt-6">
+                Tenue introuvable
+            </h1>
+
+            <p class="text-gray-500 mt-3">
+                Cette tenue n'existe pas ou n'est plus disponible.
+            </p>
+
+            <a href="catalogue.html"
+               class="inline-block mt-7 bg-[#123B32] text-white px-8 py-4 rounded-lg">
+                Retour au catalogue
+            </a>
+        </div>
+    `;
+
+} else {
+
+    document.title = produit.name + " | AFRIK STYLE";
+
+    const categories = {
+        homme: "Tenue homme",
+        femme: "Tenue femme",
+        couple: "Tenue couple",
+        enfant: "Tenue enfant"
+    };
+
+    productDetails.innerHTML = `
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+
+            <!-- PHOTO -->
+            <div class="overflow-hidden rounded-2xl bg-white shadow-sm">
+                <img
+                    src="${produit.image}"
+                    alt="${produit.name}"
+                    class="product-image w-full h-[450px] md:h-[650px] object-cover"
+                >
+            </div>
+
+            <!-- INFORMATIONS -->
+            <div class="lg:py-8">
+
+                <p class="text-sm uppercase tracking-[3px] gold font-semibold">
+                    AFRIK STYLE COLLECTION
+                </p>
+
+                <h1 class="text-3xl md:text-5xl font-bold text-[#123B32] mt-5 leading-tight">
+                    ${produit.name}
+                </h1>
+
+                <p class="text-gray-500 mt-5 leading-8">
+                    ${produit.desc}
+                </p>
+
+                <div class="border-y border-gray-200 py-6 my-8 space-y-5">
+
+                    <div class="flex justify-between gap-4">
+                        <span class="text-gray-500">Catégorie</span>
+                        <span class="font-semibold">${categories[produit.category]}</span>
+                    </div>
+
+                    <div class="flex justify-between gap-4">
+                        <span class="text-gray-500">Occasion</span>
+                        <span class="font-semibold">${produit.occasion}</span>
+                    </div>
+
+                    <div class="flex justify-between gap-4">
+                        <span class="text-gray-500">Disponibilité</span>
+                        <span class="text-[#C49A50] font-semibold">
+                            À confirmer
+                        </span>
+                    </div>
+
+                </div>
+
+                <div>
+                    <p class="text-gray-500 text-sm">Prix de location indicatif</p>
+
+                    <p class="text-3xl font-bold text-[#123B32] mt-2">
+                        ${produit.price.toLocaleString("fr-FR")} FCFA
+                    </p>
+                </div>
+
+                <!-- BOUTON WHATSAPP -->
+                <a
+                    id="whatsappReservation"
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex items-center justify-center gap-3 w-full mt-8 bg-[#25D366] hover:bg-[#1DA851] text-white font-bold px-7 py-5 rounded-xl transition"
+                >
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    Réserver cette tenue sur WhatsApp
+                </a>
+
+                <a
+                    href="catalogue.html"
+                    class="flex items-center justify-center gap-3 w-full mt-4 border border-[#123B32] text-[#123B32] font-semibold px-7 py-4 rounded-xl hover:bg-[#123B32] hover:text-white transition"
+                >
+                    <i class="fas fa-arrow-left"></i>
+                    Retour au catalogue
+                </a>
+
+                <p class="text-xs text-gray-400 mt-5 text-center">
+                    La réservation sera confirmée après vérification de la disponibilité.
+                </p>
+
+            </div>
+        </div>
+    `;
+
+
+    /* =====================================
+       GÉNÉRATION DU MESSAGE WHATSAPP
+    ===================================== */
+
+    const whatsappBtn = document.getElementById("whatsappReservation");
+
+    const message = `
+Bonjour AFRIK STYLE,
+
+Je souhaite réserver une tenue depuis votre site.
+
+Détails de la tenue :
+
+- Nom : ${produit.name}
+- Catégorie : ${categories[produit.category]}
+- Occasion : ${produit.occasion}
+- Prix : ${produit.price.toLocaleString("fr-FR")} FCFA
+
+Pouvez-vous me confirmer sa disponibilité et m'indiquer les modalités de réservation ?
+
+Merci !
+    `.trim();
+
+    whatsappBtn.href =
+        `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(message)}`;
+
+
+    /* =====================================
+       PRODUITS SIMILAIRES
+    ===================================== */
+
+    const similaires = produits
+        .filter(p => p.category === produit.category && p.id !== produit.id)
+        .slice(0, 4);
+
+    if (similaires.length > 0) {
+
+        similarSection.classList.remove("hidden");
+
+        similarProducts.innerHTML = similaires.map(p => `
+
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition">
+
+                <a href="details.html?id=${p.id}">
+                    <img
+                        src="${p.image}"
+                        alt="${p.name}"
+                        class="w-full h-72 object-cover"
+                    >
+                </a>
+
+                <div class="p-5">
+
+                    <p class="text-xs uppercase tracking-wider text-[#C49A50] font-semibold">
+                        ${categories[p.category]}
+                    </p>
+
+                    <h3 class="text-lg font-bold text-[#123B32] mt-2">
+                        ${p.name}
+                    </h3>
+
+                    <p class="text-[#123B32] font-bold mt-3">
+                        ${p.price.toLocaleString("fr-FR")} FCFA
+                    </p>
+
+                    <a
+                        href="details.html?id=${p.id}"
+                        class="block text-center mt-5 border border-[#123B32] text-[#123B32] py-3 rounded-lg hover:bg-[#123B32] hover:text-white transition"
+                    >
+                        Découvrir
+                    </a>
+
+                </div>
+            </div>
+
+        `).join("");
+
+    }
+
+}
+</script>
+
+</body>
+</html>

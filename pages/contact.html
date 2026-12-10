@@ -1,0 +1,688 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | AFRIK STYLE</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FAF8F3;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold { color: #C49A50; }
+
+        .contact-hero {
+            background:
+                linear-gradient(rgba(7,29,24,.75), rgba(7,29,24,.75)),
+                url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=2000&q=85");
+            background-size: cover;
+            background-position: center;
+        }
+
+        .input-field {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            outline: none;
+            background: white;
+        }
+
+        .input-field:focus {
+            border-color: #C49A50;
+            box-shadow: 0 0 0 2px #C49A5020;
+        }
+
+        .contact-card {
+            transition: .3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+
+<!-- NAVBAR -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="text-2xl font-bold text-[#123B32]">
+            SUNU<span class="text-[#C49A50]">.</span>DRESSING
+        </a>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+            <a href="../index.html" class="hover:text-[#C49A50]">
+                Accueil
+            </a>
+            <a href="/mon-projet-tailwind/pages/a-propos.html" class="hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="hover:text-[#C49A50]">
+                Contact
+            </a>
+
+           
+
+        </div>
+
+        <!-- ACTIONS DESKTOP -->
+        <div class="hidden md:flex items-center gap-4">
+
+            <a href="connexion.html"
+               class="text-[#123B32] font-semibold">
+                Connexion
+            </a>
+
+            <a href="catalogue.html"
+               class="bg-[#123B32] text-white px-5 py-3 rounded-lg hover:bg-[#C49A50] transition">
+                Réserver
+            </a>
+
+        </div>
+
+        <!-- BOUTON HAMBURGER -->
+        <button
+            id="menuBtn"
+            class="md:hidden text-[#123B32] p-2"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+
+            <svg id="menuIcon"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="w-7 h-7"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="2">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M4 6h16M4 12h16M4 18h16"/>
+
+            </svg>
+
+        </button>
+
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div id="mobileMenu"
+         class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-5">
+
+        <div class="flex flex-col gap-5 text-sm font-medium">
+
+            <a href="../index.html" class="mobile-link hover:text-[#C49A50]">
+                Accueil
+            </a>
+
+             <a href="/mon-projet-tailwind/pages/a-propos.html" class="mobile-link hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="mobile-link hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="mobile-link hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="mobile-link hover:text-[#C49A50]">
+                Contact
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/faq.html" class="mobile-link hover:text-[#C49A50]">
+                FAQ
+            </a>
+
+            <hr>
+
+            <a href="/mon-projet-tailwind/pages/connexion.html" class="mobile-link text-[#123B32]">
+                Connexion
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html"
+               class="mobile-link bg-[#123B32] text-white text-center py-3 rounded-lg">
+                Réserver une tenue
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="contact-hero min-h-[400px] flex items-center justify-center text-center px-6">
+
+    <div class="max-w-3xl text-white">
+
+        <p class="uppercase tracking-[4px] text-[#C49A50] text-sm font-bold">
+            Nous sommes à votre écoute
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mt-5">
+            Contactez-nous
+        </h1>
+
+        <p class="text-gray-200 mt-6 text-lg leading-8">
+            Une question sur une tenue ou une réservation ?
+            Notre équipe est disponible pour vous accompagner.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- COORDONNEES -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+
+    <div class="text-center mb-14">
+
+        <p class="gold uppercase tracking-[3px] text-sm font-bold">
+            Restons en contact
+        </p>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-[#123B32] mt-4">
+            Comment nous joindre ?
+        </h2>
+
+        <p class="text-gray-500 mt-4">
+            Choisissez le moyen de communication qui vous convient.
+        </p>
+
+    </div>
+
+
+    <div class="grid md:grid-cols-3 gap-7">
+
+        <!-- WHATSAPP -->
+        <div class="contact-card bg-white rounded-2xl p-8 text-center shadow-sm">
+
+            <div class="w-16 h-16 rounded-full bg-green-100 text-green-600 flex items-center justify-center mx-auto text-2xl">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+
+            <h3 class="text-xl font-bold text-[#123B32] mt-6">
+                WhatsApp
+            </h3>
+
+            <p class="text-gray-500 mt-3 leading-7">
+                Échangez directement avec notre équipe pour vos réservations.
+            </p>
+
+            <a href="https://wa.me/221XXXXXXXXX"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-block mt-6 text-green-600 font-bold hover:underline">
+                Nous écrire <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+
+        </div>
+
+
+        <!-- TELEPHONE -->
+        <div class="contact-card bg-white rounded-2xl p-8 text-center shadow-sm">
+
+            <div class="w-16 h-16 rounded-full bg-[#F1E5D0] text-[#C49A50] flex items-center justify-center mx-auto text-2xl">
+                <i class="fas fa-phone"></i>
+            </div>
+
+            <h3 class="text-xl font-bold text-[#123B32] mt-6">
+                Téléphone
+            </h3>
+
+            <p class="text-gray-500 mt-3 leading-7">
+                Contactez-nous pour obtenir des informations sur nos services.
+            </p>
+
+            <a href="tel:+221XXXXXXXXX"
+               class="inline-block mt-6 text-[#123B32] font-bold hover:underline">
+                Nous appeler <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+
+        </div>
+
+
+        <!-- EMAIL -->
+        <div class="contact-card bg-white rounded-2xl p-8 text-center shadow-sm">
+
+            <div class="w-16 h-16 rounded-full bg-[#F1E5D0] text-[#C49A50] flex items-center justify-center mx-auto text-2xl">
+                <i class="fas fa-envelope"></i>
+            </div>
+
+            <h3 class="text-xl font-bold text-[#123B32] mt-6">
+                E-mail
+            </h3>
+
+            <p class="text-gray-500 mt-3 leading-7">
+                Envoyez-nous vos demandes et vos questions par courrier électronique.
+            </p>
+
+            <a href="mailto:contact@afrikstyle.com"
+               class="inline-block mt-6 text-[#123B32] font-bold hover:underline">
+                Nous écrire <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FORMULAIRE CONTACT -->
+<section class="bg-white py-20 px-6">
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-start">
+
+        <!-- TEXTE -->
+        <div class="pt-5">
+
+            <p class="gold uppercase tracking-[3px] text-sm font-bold">
+                Parlons de votre projet
+            </p>
+
+            <h2 class="text-3xl md:text-5xl font-bold text-[#123B32] mt-5 leading-tight">
+                Nous serions ravis de vous accompagner.
+            </h2>
+
+            <p class="text-gray-500 leading-8 mt-6">
+                Vous recherchez une tenue pour un mariage, un baptême,
+                une réception ou une soirée spéciale ?
+                Envoyez-nous votre demande. Nous vous aiderons à trouver
+                la tenue qui correspond à vos attentes.
+            </p>
+
+            <div class="mt-10 space-y-6">
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-[#F1E5D0] rounded-full flex items-center justify-center text-[#C49A50]">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <p class="font-semibold text-[#123B32]">
+                        Des conseils pour choisir votre tenue
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-[#F1E5D0] rounded-full flex items-center justify-center text-[#C49A50]">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <p class="font-semibold text-[#123B32]">
+                        Des informations sur les disponibilités
+                    </p>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-[#F1E5D0] rounded-full flex items-center justify-center text-[#C49A50]">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <p class="font-semibold text-[#123B32]">
+                        Un accompagnement pour votre réservation
+                    </p>
+                </div>
+
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85"
+                alt="Mode et élégance"
+                class="w-full h-72 object-cover rounded-2xl mt-12">
+
+        </div>
+
+
+        <!-- FORMULAIRE -->
+        <div class="bg-[#FAF8F3] p-7 md:p-10 rounded-2xl">
+
+            <h3 class="text-2xl font-bold text-[#123B32] mb-3">
+                Envoyez-nous un message
+            </h3>
+
+            <p class="text-gray-500 text-sm mb-8">
+                Les champs marqués d'un * sont obligatoires.
+            </p>
+
+            <form id="contactForm" class="space-y-6">
+
+                <div>
+                    <label class="block font-semibold text-sm mb-2 text-[#123B32]">
+                        Nom complet *
+                    </label>
+
+                    <input type="text" id="nom"
+                           class="input-field"
+                           placeholder="Votre nom complet"
+                           required>
+                </div>
+
+                <div>
+                    <label class="block font-semibold text-sm mb-2 text-[#123B32]">
+                        Adresse e-mail
+                    </label>
+
+                    <input type="email" id="email"
+                           class="input-field"
+                           placeholder="exemple@email.com">
+                </div>
+
+                <div>
+                    <label class="block font-semibold text-sm mb-2 text-[#123B32]">
+                        Téléphone *
+                    </label>
+
+                    <input type="tel" id="telephone"
+                           class="input-field"
+                           placeholder="77 000 00 00"
+                           required>
+                </div>
+
+                <div>
+                    <label class="block font-semibold text-sm mb-2 text-[#123B32]">
+                        Sujet *
+                    </label>
+
+                    <select id="sujet" class="input-field" required>
+                        <option value="">Choisir un sujet</option>
+                        <option>Demande de réservation</option>
+                        <option>Informations sur les tarifs</option>
+                        <option>Disponibilité d'une tenue</option>
+                        <option>Conditions de location</option>
+                        <option>Autre demande</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block font-semibold text-sm mb-2 text-[#123B32]">
+                        Votre message *
+                    </label>
+
+                    <textarea id="message"
+                              rows="5"
+                              class="input-field resize-none"
+                              placeholder="Écrivez votre message ici..."
+                              required></textarea>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-[#123B32] text-white py-4 rounded-lg font-bold hover:bg-[#C49A50] transition">
+                    Envoyer le message
+                    <i class="fas fa-paper-plane ml-2"></i>
+                </button>
+
+                <p class="text-xs text-gray-400 text-center">
+                    Votre message sera préparé dans WhatsApp.
+                </p>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="py-20 px-6">
+
+    <div class="max-w-4xl mx-auto">
+
+        <div class="text-center mb-12">
+
+            <p class="gold uppercase tracking-[3px] text-sm font-bold">
+                Besoin d'aide ?
+            </p>
+
+            <h2 class="text-3xl md:text-4xl text-[#123B32] font-bold mt-4">
+                Questions fréquentes
+            </h2>
+
+        </div>
+
+
+        <div class="space-y-4">
+
+            <details class="bg-white rounded-xl p-6 shadow-sm group">
+                <summary class="cursor-pointer font-bold text-[#123B32] flex justify-between items-center">
+                    Comment réserver une tenue ?
+                    <i class="fas fa-plus text-[#C49A50] group-open:rotate-45 transition"></i>
+                </summary>
+
+                <p class="text-gray-500 leading-7 mt-4">
+                    Parcourez notre catalogue, sélectionnez la tenue souhaitée,
+                    puis remplissez le formulaire de réservation.
+                    Vous pourrez ensuite envoyer votre demande sur WhatsApp.
+                </p>
+            </details>
+
+
+            <details class="bg-white rounded-xl p-6 shadow-sm group">
+                <summary class="cursor-pointer font-bold text-[#123B32] flex justify-between items-center">
+                    Est-il possible de louer une tenue pour un mariage ?
+                    <i class="fas fa-plus text-[#C49A50] group-open:rotate-45 transition"></i>
+                </summary>
+
+                <p class="text-gray-500 leading-7 mt-4">
+                    Oui, notre catalogue propose des tenues adaptées
+                    aux mariages, réceptions et autres cérémonies.
+                </p>
+            </details>
+
+
+            <details class="bg-white rounded-xl p-6 shadow-sm group">
+                <summary class="cursor-pointer font-bold text-[#123B32] flex justify-between items-center">
+                    Comment connaître les tarifs ?
+                    <i class="fas fa-plus text-[#C49A50] group-open:rotate-45 transition"></i>
+                </summary>
+
+                <p class="text-gray-500 leading-7 mt-4">
+                    Les tarifs indicatifs sont affichés sur les fiches
+                    des tenues. Contactez-nous pour confirmer le prix
+                    et les conditions de location.
+                </p>
+            </details>
+
+
+            <details class="bg-white rounded-xl p-6 shadow-sm group">
+                <summary class="cursor-pointer font-bold text-[#123B32] flex justify-between items-center">
+                    Comment confirmer ma réservation ?
+                    <i class="fas fa-plus text-[#C49A50] group-open:rotate-45 transition"></i>
+                </summary>
+
+                <p class="text-gray-500 leading-7 mt-4">
+                    Après l'envoi de votre demande, notre équipe vous
+                    contactera pour vérifier la disponibilité et vous
+                    communiquer les modalités de confirmation.
+                </p>
+            </details>
+
+
+            <details class="bg-white rounded-xl p-6 shadow-sm group">
+                <summary class="cursor-pointer font-bold text-[#123B32] flex justify-between items-center">
+                    Puis-je annuler une réservation ?
+                    <i class="fas fa-plus text-[#C49A50] group-open:rotate-45 transition"></i>
+                </summary>
+
+                <p class="text-gray-500 leading-7 mt-4">
+                    Les conditions d'annulation sont communiquées
+                    par notre équipe au moment de la confirmation
+                    de votre réservation.
+                </p>
+            </details>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+<section class="bg-[#123B32] py-16 px-6 text-center text-white">
+
+    <p class="text-[#C49A50] uppercase tracking-[3px] text-sm font-bold">
+        AFRIK STYLE
+    </p>
+
+    <h2 class="text-3xl md:text-4xl font-bold mt-4">
+        Trouvez la tenue qui vous ressemble.
+    </h2>
+
+    <p class="text-gray-300 mt-5">
+        Découvrez notre collection et préparez votre prochain événement.
+    </p>
+
+    <a href="catalogue.html"
+       class="inline-block bg-[#C49A50] text-white px-8 py-4 rounded-full mt-8 hover:bg-white hover:text-[#123B32] transition font-bold">
+        Découvrir le catalogue
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="bg-[#071D30] text-white pt-14 pb-8 px-6">
+
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+
+        <div>
+            <h2 class="text-2xl font-bold">
+                AFRIK <span class="text-[#C49A50]">STYLE</span>
+            </h2>
+
+            <p class="text-gray-400 mt-4 leading-7">
+                Votre élégance, notre priorité.
+                Une nouvelle expérience de location
+                de vêtements pour vos événements.
+            </p>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-lg mb-5">Navigation</h3>
+
+            <div class="space-y-3 text-gray-400">
+                <a href="../index.html" class="block hover:text-[#C49A50]">Accueil</a>
+                <a href="catalogue.html" class="block hover:text-[#C49A50]">Catalogue</a>
+                <a href="a-propos.html" class="block hover:text-[#C49A50]">À propos</a>
+                <a href="contact.html" class="block hover:text-[#C49A50]">Contact</a>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="font-bold text-lg mb-5">Contact</h3>
+
+            <div class="space-y-4 text-gray-400">
+                <p><i class="fab fa-whatsapp mr-3 text-[#C49A50]"></i> WhatsApp</p>
+                <p><i class="fas fa-envelope mr-3 text-[#C49A50]"></i> E-mail</p>
+                <p><i class="fas fa-map-marker-alt mr-3 text-[#C49A50]"></i> Sénégal</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-400">
+        © 2026 AFRIK STYLE. Tous droits réservés.
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+<script>
+
+// NUMÉRO WHATSAPP
+const numeroWhatsApp = "221708479983";
+
+
+// FORMULAIRE CONTACT
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const nom = document.getElementById("nom").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const telephone = document.getElementById("telephone").value.trim();
+    const sujet = document.getElementById("sujet").value;
+    const messageClient = document.getElementById("message").value.trim();
+
+    const message = `
+Bonjour AFRIK STYLE,
+
+Je souhaite vous contacter.
+
+INFORMATIONS :
+Nom : ${nom}
+Email : ${email || "Non renseigné"}
+Téléphone : ${telephone}
+
+SUJET :
+${sujet}
+
+MESSAGE :
+${messageClient}
+
+Merci de me répondre.
+    `.trim();
+
+    const url = `https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(message)}`;
+
+    window.open(url, "_blank");
+
+});
+
+
+// MENU MOBILE
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("hidden");
+
+    const icon = menuBtn.querySelector("i");
+
+    icon.classList.toggle("fa-bars");
+    icon.classList.toggle("fa-times");
+
+});
+
+</script>
+
+</body>
+</html>

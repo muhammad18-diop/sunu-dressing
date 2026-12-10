@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos | AFRIK STYLE</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: "#123B32",
+            gold: "#C49A50",
+            cream: "#FAF8F3"
+          },
+          fontFamily: {
+            sans: ["DM Sans", "sans-serif"],
+            serif: ["Playfair Display", "serif"]
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: "DM Sans", sans-serif; }
+    .hero {
+      background:
+        linear-gradient(rgba(7, 29, 24, .65), rgba(7, 29, 24, .65)),
+        url("https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=2000&q=85");
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body class="bg-cream text-gray-800">
+
+  <!-- NAVBAR -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="text-2xl font-bold text-[#123B32]">
+            SUNU<span class="text-[#C49A50]">.</span>DRESSING
+        </a>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+            <a href="../index.html" class="hover:text-[#C49A50]">
+                Accueil
+            </a>
+            <a href="/mon-projet-tailwind/pages/a-propos.html" class="hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="hover:text-[#C49A50]">
+                Contact
+            </a>
+
+           
+
+        </div>
+
+        <!-- ACTIONS DESKTOP -->
+        <div class="hidden md:flex items-center gap-4">
+
+            <a href="connexion.html"
+               class="text-[#123B32] font-semibold">
+                Connexion
+            </a>
+
+            <a href="catalogue.html"
+               class="bg-[#123B32] text-white px-5 py-3 rounded-lg hover:bg-[#C49A50] transition">
+                Réserver
+            </a>
+
+        </div>
+
+        <!-- BOUTON HAMBURGER -->
+        <button
+            id="menuBtn"
+            class="md:hidden text-[#123B32] p-2"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+
+            <svg id="menuIcon"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="w-7 h-7"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="2">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M4 6h16M4 12h16M4 18h16"/>
+
+            </svg>
+
+        </button>
+
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div id="mobileMenu"
+         class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-5">
+
+        <div class="flex flex-col gap-5 text-sm font-medium">
+
+            <a href="../index.html" class="mobile-link hover:text-[#C49A50]">
+                Accueil
+            </a>
+
+             <a href="/mon-projet-tailwind/pages/a-propos.html" class="mobile-link hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="mobile-link hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="mobile-link hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="mobile-link hover:text-[#C49A50]">
+                Contact
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/faq.html" class="mobile-link hover:text-[#C49A50]">
+                FAQ
+            </a>
+
+            <hr>
+
+            <a href="/mon-projet-tailwind/pages/connexion.html" class="mobile-link text-[#123B32]">
+                Connexion
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html"
+               class="mobile-link bg-[#123B32] text-white text-center py-3 rounded-lg">
+                Réserver une tenue
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+  <!-- HERO -->
+  <section class="hero min-h-[430px] flex items-center justify-center text-center px-6">
+    <div class="max-w-3xl text-white">
+      <p class="uppercase tracking-[4px] text-gold text-sm mb-5">
+        Notre univers
+      </p>
+
+      <h1 class="font-serif text-4xl md:text-6xl font-bold mb-6">
+        L'élégance à portée de tous
+      </h1>
+
+      <p class="text-gray-200 text-lg leading-relaxed">
+        Découvrez AFRIK STYLE, votre partenaire pour trouver la tenue idéale
+        lors de vos plus beaux événements.
+      </p>
+    </div>
+  </section>
+
+  <!-- PRESENTATION -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+
+      <div>
+        <p class="text-gold uppercase tracking-[3px] text-sm font-bold mb-4">
+          Qui sommes-nous ?
+        </p>
+
+        <h2 class="font-serif text-3xl md:text-4xl text-forest font-bold mb-6">
+          Bienvenue dans l'univers AFRIK STYLE
+        </h2>
+
+        <p class="text-gray-600 leading-8 mb-5">
+          AFRIK STYLE est une plateforme dédiée à la location de vêtements
+          élégants pour vos événements et occasions spéciales.
+        </p>
+
+        <p class="text-gray-600 leading-8 mb-5">
+          Notre ambition est de vous permettre d'accéder facilement à des
+          tenues soigneusement sélectionnées, sans avoir à investir dans
+          l'achat d'une tenue que vous ne porterez peut-être qu'une seule fois.
+        </p>
+
+        <p class="text-gray-600 leading-8">
+          Mariage, baptême, réception, gala, cérémonie ou soirée :
+          nous vous accompagnons dans le choix d'une tenue adaptée à chaque
+          moment important.
+        </p>
+
+        <a href="catalogue.html"
+           class="inline-block mt-8 bg-forest text-white px-7 py-4 rounded-full hover:bg-gold transition">
+          Explorer le catalogue
+          <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+      </div>
+
+      <div class="relative">
+        <img
+          src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1000&q=85"
+          alt="Collection de vêtements élégants"
+          class="w-full h-[480px] object-cover rounded-2xl shadow-xl">
+
+        <div class="absolute -bottom-6 -left-5 bg-gold text-white p-7 rounded-xl shadow-lg">
+          <p class="font-serif text-3xl font-bold">AFRIK</p>
+          <p class="text-sm tracking-widest">STYLE</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="bg-forest py-20 px-6 text-white">
+    <div class="max-w-5xl mx-auto text-center">
+      <p class="text-gold uppercase tracking-[3px] text-sm font-bold mb-4">
+        Notre mission
+      </p>
+
+      <h2 class="font-serif text-3xl md:text-5xl font-bold mb-8">
+        Vous aider à briller à chaque occasion
+      </h2>
+
+      <p class="text-gray-200 leading-8 text-lg max-w-3xl mx-auto">
+        Nous voulons rendre la location de vêtements plus simple,
+        accessible et agréable. Notre objectif est de vous offrir
+        une expérience pratique pour choisir une tenue qui correspond
+        à votre style, à votre événement et à votre budget.
+      </p>
+    </div>
+  </section>
+
+  <!-- VALEURS -->
+  <section class="py-20 px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-14">
+        <p class="text-gold uppercase tracking-[3px] text-sm font-bold mb-4">
+          Nos engagements
+        </p>
+
+        <h2 class="font-serif text-3xl md:text-4xl text-forest font-bold">
+          Ce qui nous distingue
+        </h2>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm text-center">
+          <div class="w-16 h-16 bg-cream text-gold rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest mb-4">
+            Élégance
+          </h3>
+          <p class="text-gray-600 leading-7">
+            Des tenues sélectionnées pour vous permettre de vous présenter
+            avec style lors de vos événements.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm text-center">
+          <div class="w-16 h-16 bg-cream text-gold rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-hand-holding-dollar"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest mb-4">
+            Accessibilité
+          </h3>
+          <p class="text-gray-600 leading-7">
+            Profitez d'une belle tenue pour une occasion particulière
+            sans devoir nécessairement l'acheter.
+          </p>
+        </div>
+
+        <div class="bg-white p-8 rounded-2xl shadow-sm text-center">
+          <div class="w-16 h-16 bg-cream text-gold rounded-full flex items-center justify-center text-2xl mx-auto mb-6">
+            <i class="fas fa-heart"></i>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-forest mb-4">
+            Satisfaction
+          </h3>
+          <p class="text-gray-600 leading-7">
+            Nous accordons une attention particulière à votre expérience,
+            de la sélection à la réservation.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EVENEMENTS -->
+  <section class="py-20 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="text-center mb-12">
+        <p class="text-gold uppercase tracking-[3px] text-sm font-bold mb-4">
+          Pour vos moments importants
+        </p>
+        <h2 class="font-serif text-3xl md:text-4xl text-forest font-bold">
+          Une tenue pour chaque occasion
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+        <div class="relative h-64 rounded-xl overflow-hidden group">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80"
+               alt="Mariage" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-black/40 flex items-end p-5">
+            <h3 class="text-white font-serif text-xl font-bold">Mariages</h3>
+          </div>
+        </div>
+
+        <div class="relative h-64 rounded-xl overflow-hidden group">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80"
+               alt="Réception" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-black/40 flex items-end p-5">
+            <h3 class="text-white font-serif text-xl font-bold">Réceptions</h3>
+          </div>
+        </div>
+
+        <div class="relative h-64 rounded-xl overflow-hidden group">
+          <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=700&q=80"
+               alt="Gala" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-black/40 flex items-end p-5">
+            <h3 class="text-white font-serif text-xl font-bold">Galas</h3>
+          </div>
+        </div>
+
+        <div class="relative h-64 rounded-xl overflow-hidden group">
+          <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=700&q=80"
+               alt="Cérémonie" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+          <div class="absolute inset-0 bg-black/40 flex items-end p-5">
+            <h3 class="text-white font-serif text-xl font-bold">Cérémonies</h3>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-20 px-6 text-center">
+    <div class="max-w-3xl mx-auto">
+      <h2 class="font-serif text-3xl md:text-4xl text-forest font-bold mb-6">
+        Prêt à trouver votre prochaine tenue ?
+      </h2>
+
+      <p class="text-gray-600 leading-7 mb-8">
+        Parcourez notre catalogue et trouvez la tenue qui vous accompagnera
+        lors de votre prochain événement.
+      </p>
+
+      <a href="catalogue.html"
+         class="inline-block bg-gold text-white px-8 py-4 rounded-full font-bold hover:bg-forest transition">
+        Découvrir nos collections
+        <i class="fas fa-arrow-right ml-2"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#071D30] text-white pt-14 pb-8 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-10">
+
+      <div>
+        <h2 class="font-serif text-2xl font-bold mb-4">
+          AFRIK <span class="text-gold">STYLE</span>
+        </h2>
+        <p class="text-gray-300 leading-7">
+          L'élégance et le style à votre portée.
+          Découvrez une nouvelle façon de vous habiller
+          pour vos événements.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-4">Navigation</h3>
+        <ul class="space-y-3 text-gray-300">
+          <li><a href="../index.html" class="hover:text-gold">Accueil</a></li>
+          <li><a href="catalogue.html" class="hover:text-gold">Catalogue</a></li>
+          <li><a href="a-propos.html" class="hover:text-gold">À propos</a></li>
+          <li><a href="contact.html" class="hover:text-gold">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="font-bold text-lg mb-4">Nos collections</h3>
+        <ul class="space-y-3 text-gray-300">
+          <li>Tenues pour hommes</li>
+          <li>Robes de cérémonie</li>
+          <li>Tenues de soirée</li>
+          <li>Collections événementielles</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto border-t border-white/20 mt-12 pt-6 text-center text-gray-400 text-sm">
+      © 2026 AFRIK STYLE. Tous droits réservés.
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+
+      const icon = menuBtn.querySelector("i");
+      icon.classList.toggle("fa-bars");
+      icon.classList.toggle("fa-times");
+    });
+  </script>
+
+</body>
+</html>

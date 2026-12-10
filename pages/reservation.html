@@ -1,0 +1,636 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservation | AFRIK STYLE</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FAF8F3;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .gold { color: #C49A50; }
+
+        .input-field {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            outline: none;
+            background: white;
+        }
+
+        .input-field:focus {
+            border-color: #C49A50;
+            box-shadow: 0 0 0 2px #C49A5020;
+        }
+
+        .field-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 9px;
+            color: #123B32;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="bg-white shadow-sm sticky top-0 z-50">
+
+    <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+        <!-- LOGO -->
+        <a href="../index.html"
+           class="text-2xl font-bold text-[#123B32]">
+            SUNU<span class="text-[#C49A50]">.</span>DRESSING
+        </a>
+
+        <!-- MENU DESKTOP -->
+        <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+            <a href="index.html" class="hover:text-[#C49A50]">
+                Accueil
+            </a>
+            <a href="/mon-projet-tailwind/pages/a-propos.html" class="hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="hover:text-[#C49A50]">
+                Contact
+            </a>
+
+           
+
+        </div>
+
+        <!-- ACTIONS DESKTOP -->
+        <div class="hidden md:flex items-center gap-4">
+
+            <a href="connexion.html"
+               class="text-[#123B32] font-semibold">
+                Connexion
+            </a>
+
+            <a href="catalogue.html"
+               class="bg-[#123B32] text-white px-5 py-3 rounded-lg hover:bg-[#C49A50] transition">
+                Réserver
+            </a>
+
+        </div>
+
+        <!-- BOUTON HAMBURGER -->
+        <button
+            id="menuBtn"
+            class="md:hidden text-[#123B32] p-2"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu">
+
+            <svg id="menuIcon"
+                 xmlns="http://www.w3.org/2000/svg"
+                 class="w-7 h-7"
+                 fill="none"
+                 viewBox="0 0 24 24"
+                 stroke="currentColor"
+                 stroke-width="2">
+
+                <path stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M4 6h16M4 12h16M4 18h16"/>
+
+            </svg>
+
+        </button>
+
+    </nav>
+
+    <!-- MENU MOBILE -->
+    <div id="mobileMenu"
+         class="hidden md:hidden bg-white border-t border-gray-100 px-6 py-5">
+
+        <div class="flex flex-col gap-5 text-sm font-medium">
+
+            <a href="../index.html" class="mobile-link hover:text-[#C49A50]">
+                Accueil
+            </a>
+
+             <a href="/mon-projet-tailwind/pages/a-propos.html" class="mobile-link hover:text-[#C49A50]">
+                À propos
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html" class="mobile-link hover:text-[#C49A50]">
+                Nos tenues
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/reservation.html" class="mobile-link hover:text-[#C49A50]">
+                Réserver
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/contact.html" class="mobile-link hover:text-[#C49A50]">
+                Contact
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/faq.html" class="mobile-link hover:text-[#C49A50]">
+                FAQ
+            </a>
+
+            <hr>
+
+            <a href="/mon-projet-tailwind/pages/connexion.html" class="mobile-link text-[#123B32]">
+                Connexion
+            </a>
+
+            <a href="/mon-projet-tailwind/pages/catalogue.html"
+               class="mobile-link bg-[#123B32] text-white text-center py-3 rounded-lg">
+                Réserver une tenue
+            </a>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+<section class="bg-[#123B32] py-20 px-5 text-center text-white">
+
+    <p class="uppercase tracking-[4px] text-[#C49A50] text-sm">
+        AFRIK STYLE
+    </p>
+
+    <h1 class="text-4xl md:text-5xl mt-5 font-bold">
+        Votre réservation
+    </h1>
+
+    <p class="text-gray-200 mt-5 max-w-xl mx-auto leading-8">
+        Quelques informations suffisent pour préparer la location
+        de votre tenue pour votre prochain événement.
+    </p>
+
+</section>
+
+
+<!-- FORMULAIRE -->
+<main class="max-w-7xl mx-auto px-5 py-16">
+
+    <div class="grid lg:grid-cols-3 gap-10">
+
+        <!-- FORMULAIRE -->
+        <div class="lg:col-span-2 bg-white p-7 md:p-10 rounded-2xl shadow-sm">
+
+            <div class="mb-10">
+                <p class="gold uppercase tracking-[3px] text-xs font-bold">
+                    Informations personnelles
+                </p>
+
+                <h2 class="text-3xl text-[#123B32] mt-3 font-bold">
+                    Complétez votre demande
+                </h2>
+            </div>
+
+            <form id="reservationForm" class="space-y-8">
+
+                <!-- CLIENT -->
+                <div>
+                    <h3 class="text-xl text-[#123B32] font-bold mb-6">
+                        01. Vos coordonnées
+                    </h3>
+
+                    <div class="grid md:grid-cols-2 gap-5">
+
+                        <div>
+                            <label class="field-label">Nom complet *</label>
+                            <input type="text" id="nom" class="input-field"
+                                   placeholder="Votre nom complet" required>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Téléphone *</label>
+                            <input type="tel" id="telephone" class="input-field"
+                                   placeholder="77 000 00 00" required>
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label class="field-label">Adresse e-mail</label>
+                            <input type="email" id="email" class="input-field"
+                                   placeholder="exemple@email.com">
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="border-t pt-8">
+
+                    <h3 class="text-xl text-[#123B32] font-bold mb-6">
+                        02. Votre tenue
+                    </h3>
+
+                    <div class="grid md:grid-cols-2 gap-5">
+
+                        <div class="md:col-span-2">
+                            <label class="field-label">Tenue souhaitée *</label>
+                            <select id="tenue" class="input-field" required>
+                                <option value="">Choisir une tenue</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Taille *</label>
+                            <select id="taille" class="input-field" required>
+                                <option value="">Choisir une taille</option>
+                                <option>XS</option>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>XXL</option>
+                                <option>Sur mesure</option>
+                                <option>À confirmer</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Quantité *</label>
+                            <input type="number" id="quantite"
+                                   class="input-field" min="1" max="10"
+                                   value="1" required>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="border-t pt-8">
+
+                    <h3 class="text-xl text-[#123B32] font-bold mb-6">
+                        03. Votre événement
+                    </h3>
+
+                    <div class="grid md:grid-cols-2 gap-5">
+
+                        <div>
+                            <label class="field-label">Type d'événement *</label>
+                            <select id="evenement" class="input-field" required>
+                                <option value="">Choisir</option>
+                                <option>Mariage</option>
+                                <option>Baptême</option>
+                                <option>Réception</option>
+                                <option>Gala</option>
+                                <option>Soirée</option>
+                                <option>Anniversaire</option>
+                                <option>Autre</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Date de l'événement *</label>
+                            <input type="date" id="dateEvenement"
+                                   class="input-field" required>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Date de récupération *</label>
+                            <input type="date" id="dateRetrait"
+                                   class="input-field" required>
+                        </div>
+
+                        <div>
+                            <label class="field-label">Date de retour souhaitée *</label>
+                            <input type="date" id="dateRetour"
+                                   class="input-field" required>
+                        </div>
+
+                        <div class="md:col-span-2">
+                            <label class="field-label">Lieu de l'événement</label>
+                            <input type="text" id="lieu" class="input-field"
+                                   placeholder="Ex : Dakar, Thiès...">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="border-t pt-8">
+
+                    <h3 class="text-xl text-[#123B32] font-bold mb-6">
+                        04. Informations complémentaires
+                    </h3>
+
+                    <textarea id="message" rows="4" class="input-field"
+                              placeholder="Précisez vos besoins particuliers..."></textarea>
+
+                </div>
+
+
+                <button type="submit"
+                        class="w-full bg-[#25D366] text-white py-5 rounded-xl font-bold hover:bg-[#1DA851] transition flex items-center justify-center gap-3">
+
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                    Envoyer ma demande sur WhatsApp
+
+                </button>
+
+                <p class="text-xs text-gray-400 text-center">
+                    Votre demande sera envoyée sur WhatsApp.
+                    La réservation n'est définitive qu'après confirmation.
+                </p>
+
+            </form>
+
+        </div>
+
+
+        <!-- RECAPITULATIF -->
+        <aside>
+
+            <div class="bg-white rounded-2xl shadow-sm p-7 sticky top-28">
+
+                <p class="gold text-xs uppercase tracking-[3px] font-bold">
+                    Votre sélection
+                </p>
+
+                <h2 class="text-2xl text-[#123B32] font-bold mt-3 mb-6">
+                    Récapitulatif
+                </h2>
+
+                <img id="resumeImage"
+                     src="https://placehold.co/600x700/F1E5D0/123B32?text=AFRIK+STYLE"
+                     class="w-full h-64 object-cover rounded-xl"
+                     alt="Tenue sélectionnée">
+
+                <h3 id="resumeName" class="text-xl text-[#123B32] font-bold mt-5">
+                    Aucune tenue sélectionnée
+                </h3>
+
+                <p id="resumeCategory" class="text-gray-500 text-sm mt-2">
+                    Sélectionnez une tenue
+                </p>
+
+                <div class="border-t mt-6 pt-5 flex justify-between">
+                    <span class="text-gray-500">Prix unitaire</span>
+                    <strong id="resumePrice" class="text-[#123B32]">—</strong>
+                </div>
+
+                <div class="border-t mt-5 pt-5 flex justify-between">
+                    <span class="text-gray-500">Quantité</span>
+                    <strong id="resumeQuantity">1</strong>
+                </div>
+
+                <div class="border-t mt-5 pt-5 flex justify-between gap-3">
+                    <span class="font-bold text-[#123B32]">Total indicatif</span>
+                    <strong id="resumeTotal" class="text-xl text-[#C49A50]">—</strong>
+                </div>
+
+                <div class="mt-6 bg-[#F1E5D0] p-4 rounded-lg text-sm text-gray-600 leading-6">
+                    <i class="fas fa-info-circle text-[#C49A50] mr-2"></i>
+                    Le tarif définitif et la disponibilité seront confirmés par notre équipe.
+                </div>
+
+            </div>
+
+        </aside>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="bg-[#071D30] text-white py-10 px-5 text-center">
+
+    <h2 class="text-2xl font-bold">
+        AFRIK <span class="text-[#C49A50]">STYLE</span>
+    </h2>
+
+    <p class="text-gray-400 mt-4 text-sm">
+        © 2026 AFRIK STYLE. Tous droits réservés.
+    </p>
+
+</footer>
+
+
+<script>
+/* ==================================
+   NUMÉRO WHATSAPP
+================================== */
+
+const numeroWhatsApp = "221708479983";  // Remplacez par votre numéro WhatsApp réel
+
+
+/* ==================================
+   CATALOGUE DES TENUES
+================================== */
+
+const produits = [
+
+    {id:1, name:"Costume classique noir", category:"Homme", price:15000, image:"https://static.wixstatic.com/media/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png/v1/fill/w_667%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png"},
+    {id:2, name:"Smoking noir prestige", category:"Homme", price:20000, image:"https://staglondon.com/cdn/shop/files/2_men_tuxedo_image.png?v=1745951795&width=3200"},
+    {id:3, name:"Costume bleu marine", category:"Homme", price:17000, image:"https://static.wixstatic.com/media/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png/v1/fill/w_667%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png"},
+    {id:4, name:"Smoking de cérémonie", category:"Homme", price:22000, image:"https://staglondon.com/cdn/shop/files/2_men_tuxedo_image.png?v=1745951795&width=3200"},
+    {id:5, name:"Costume trois pièces", category:"Homme", price:20000, image:"https://static.wixstatic.com/media/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png/v1/fill/w_667%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png"},
+
+    {id:10, name:"Robe de soirée élégante", category:"Femme", price:18000, image:"https://cdn.myikas.com/images/45146295-4e70-4c38-b21d-c3174d28fbe3/407c4499-351a-49b7-a076-152997764486/image_3840.webp"},
+    {id:11, name:"Robe de gala longue", category:"Femme", price:25000, image:"https://thezks.com/cdn/shop/articles/thezks-36-beden-abiye-elbise-rehberi-kapak_f1be9461-f95c-474f-8d3f-269fde5f03dc.jpg?v=1776419931"},
+    {id:12, name:"Robe de réception", category:"Femme", price:20000, image:"https://cdn.myikas.com/images/45146295-4e70-4c38-b21d-c3174d28fbe3/407c4499-351a-49b7-a076-152997764486/image_3840.webp"},
+    {id:13, name:"Robe de mariage invitée", category:"Femme", price:22000, image:"https://thezks.com/cdn/shop/articles/thezks-36-beden-abiye-elbise-rehberi-kapak_f1be9461-f95c-474f-8d3f-269fde5f03dc.jpg?v=1776419931"},
+
+    {id:19, name:"Ensemble couple élégant", category:"Couple", price:35000, image:"https://static.wixstatic.com/media/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png/v1/fill/w_980%2Ch_1470%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png"},
+
+    {id:25, name:"Costume enfant cérémonie", category:"Enfant", price:10000, image:"https://cdn.shopify.com/s/files/1/0810/0354/4870/files/four_kids_in_fancy_cloths_for_banner_Canada.jpg?v=1774021994"},
+    {id:26, name:"Robe enfant élégante", category:"Enfant", price:9000, image:"https://www.aylinshops.com/cdn/shop/collections/9022a705161ff42b7879d88f1fd6d0e8_2421ed95-d3b5-47ed-9fe9-812f3fd9d3.png?v=1775670996"}
+
+];
+
+
+/* ==================================
+   RÉCUPÉRER LA TENUE DEPUIS L'URL
+================================== */
+
+const params = new URLSearchParams(window.location.search);
+const id = Number(params.get("id"));
+
+const selectTenue = document.getElementById("tenue");
+
+produits.forEach(p => {
+
+    const option = document.createElement("option");
+
+    option.value = p.id;
+    option.textContent = `${p.name} - ${p.price.toLocaleString("fr-FR")} FCFA`;
+
+    selectTenue.appendChild(option);
+
+});
+
+
+/* ==================================
+   SÉLECTION ET RÉCAPITULATIF
+================================== */
+
+function actualiserResume() {
+
+    const p = produits.find(item => item.id === Number(selectTenue.value));
+
+    if (!p) return;
+
+    const quantite = Number(document.getElementById("quantite").value) || 1;
+
+    document.getElementById("resumeImage").src = p.image;
+    document.getElementById("resumeName").textContent = p.name;
+    document.getElementById("resumeCategory").textContent = p.category;
+    document.getElementById("resumePrice").textContent =
+        p.price.toLocaleString("fr-FR") + " FCFA";
+
+    document.getElementById("resumeQuantity").textContent = quantite;
+
+    document.getElementById("resumeTotal").textContent =
+        (p.price * quantite).toLocaleString("fr-FR") + " FCFA";
+
+}
+
+if (produits.some(p => p.id === id)) {
+    selectTenue.value = String(id);
+}
+
+selectTenue.addEventListener("change", actualiserResume);
+document.getElementById("quantite").addEventListener("input", actualiserResume);
+
+actualiserResume();
+
+
+/* ==================================
+   DATE MINIMALE
+================================== */
+
+const today = new Date().toISOString().split("T")[0];
+
+["dateEvenement", "dateRetrait", "dateRetour"].forEach(id => {
+    document.getElementById(id).min = today;
+});
+
+
+/* ==================================
+   ENVOI WHATSAPP
+================================== */
+
+document.getElementById("reservationForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const p = produits.find(item => item.id === Number(selectTenue.value));
+
+    if (!p) {
+        alert("Veuillez sélectionner une tenue.");
+        return;
+    }
+
+    const nom = document.getElementById("nom").value.trim();
+    const telephone = document.getElementById("telephone").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const taille = document.getElementById("taille").value;
+    const quantite = Number(document.getElementById("quantite").value);
+    const evenement = document.getElementById("evenement").value;
+    const dateEvenement = document.getElementById("dateEvenement").value;
+    const dateRetrait = document.getElementById("dateRetrait").value;
+    const dateRetour = document.getElementById("dateRetour").value;
+    const lieu = document.getElementById("lieu").value.trim();
+    const messageClient = document.getElementById("message").value.trim();
+
+    if (new Date(dateRetrait) > new Date(dateEvenement) ||
+        new Date(dateRetour) < new Date(dateEvenement) ||
+        new Date(dateRetour) < new Date(dateRetrait)) {
+
+        alert("Vérifiez les dates de récupération, d'événement et de retour.");
+        return;
+    }
+
+    const total = p.price * quantite;
+
+    const message = `
+Bonjour AFRIK STYLE,
+
+Je souhaite effectuer une demande de réservation.
+
+INFORMATIONS CLIENT
+Nom : ${nom}
+Téléphone : ${telephone}
+Email : ${email || "Non renseigné"}
+
+TENUE
+Nom : ${p.name}
+Catégorie : ${p.category}
+Taille : ${taille}
+Quantité : ${quantite}
+Prix unitaire : ${p.price.toLocaleString("fr-FR")} FCFA
+Total indicatif : ${total.toLocaleString("fr-FR")} FCFA
+
+ÉVÉNEMENT
+Type : ${evenement}
+Date : ${dateEvenement}
+Récupération : ${dateRetrait}
+Retour : ${dateRetour}
+Lieu : ${lieu || "Non renseigné"}
+
+INFORMATIONS COMPLÉMENTAIRES
+${messageClient || "Aucune"}
+
+Merci de me confirmer la disponibilité de cette tenue ainsi que les modalités de location.
+    `.trim();
+
+    const url = "https://wa.me/" + numeroWhatsApp +
+        "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+
+});
+
+
+/* ==================================
+   MENU MOBILE
+================================== */
+
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+const menuIcon = document.getElementById("menuIcon");
+
+menuBtn.addEventListener("click", () => {
+
+    mobileMenu.classList.toggle("hidden");
+
+    menuIcon.classList.toggle("fa-bars");
+    menuIcon.classList.toggle("fa-times");
+
+});
+
+</script>
+
+</body>
+</html>
