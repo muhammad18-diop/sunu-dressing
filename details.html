@@ -1,10 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Détails de la tenue | AFRIK STYLE</title>
+    <title>Détails de la tenue | SUNU DRESSING</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
 
@@ -64,7 +63,7 @@
                 À propos
             </a>
 
-            <a href="  catalogue.html" class="hover:text-[#C49A50]">
+            <a href="catalogue.html" class="hover:text-[#C49A50]">
                 Nos tenues
             </a>
 
@@ -72,11 +71,9 @@
                 Réserver
             </a>
 
-            <a href=" contact.html" class="hover:text-[#C49A50]">
+            <a href="contact.html" class="hover:text-[#C49A50]">
                 Contact
             </a>
-
-           
 
         </div>
 
@@ -131,11 +128,11 @@
                 Accueil
             </a>
 
-             <a href="a-propos.html" class="mobile-link hover:text-[#C49A50]">
+            <a href="a-propos.html" class="mobile-link hover:text-[#C49A50]">
                 À propos
             </a>
 
-            <a href=" catalogue.html" class="mobile-link hover:text-[#C49A50]">
+            <a href="catalogue.html" class="mobile-link hover:text-[#C49A50]">
                 Nos tenues
             </a>
 
@@ -147,11 +144,7 @@
                 Contact
             </a>
 
-            
-
             <hr>
-
-            
 
             <a href="catalogue.html"
                class="mobile-link bg-[#123B32] text-white text-center py-3 rounded-lg">
@@ -167,7 +160,7 @@
 <!-- FIL D'ARIANE -->
 <section class="max-w-7xl mx-auto px-5 pt-8">
     <div class="text-sm text-gray-500">
-        <a href="../index.html" class="hover:text-[#C49A50]">Accueil</a>
+        <a href="index.html" class="hover:text-[#C49A50]">Accueil</a>
         <span class="mx-2">/</span>
         <a href="catalogue.html" class="hover:text-[#C49A50]">Catalogue</a>
         <span class="mx-2">/</span>
@@ -209,17 +202,17 @@
 <section class="bg-[#F1E5D0] py-16 px-5 mt-16">
     <div class="max-w-4xl mx-auto text-center">
         <p class="uppercase tracking-[3px] text-sm gold font-semibold">
-            AFRIK STYLE
+            SUNU DRESSING
         </p>
 
         <h2 class="text-3xl md:text-4xl text-[#123B32] font-bold mt-3">
-            L'élégance pour vos plus beaux événements
+            L'élégance sénégalaise pour vos plus beaux événements
         </h2>
 
         <p class="text-gray-600 mt-5 leading-8">
-            Découvrez notre sélection de tenues élégantes pour vos mariages,
-            réceptions, soirées, galas et cérémonies. AFRIK STYLE vous accompagne
-            dans vos moments les plus importants.
+            Découvrez notre sélection de tenues traditionnelles sénégalaises pour vos mariages,
+            baptêmes (nguénte), réceptions, soirées, galas et cérémonies. SUNU DRESSING vous accompagne
+            dans vos moments les plus importants au Sénégal.
         </p>
 
         <a href="catalogue.html"
@@ -231,17 +224,17 @@
 
 
 <!-- FOOTER -->
-<footer class="bg-[#071D30] text-white pt-14 pb-8 px-5">
+<footer class="bg-[#0B2923] text-white pt-14 pb-8 px-5">
     <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
 
         <div>
             <h2 class="text-2xl font-bold">
-                AFRIK <span class="text-[#C49A50]">STYLE</span>
+                SUNU<span class="text-[#C49A50]">.</span>DRESSING
             </h2>
 
             <p class="text-gray-300 mt-4 leading-7">
-                Votre élégance, notre priorité. Découvrez des tenues
-                modernes et raffinées pour toutes vos cérémonies.
+                Votre élégance sénégalaise, notre priorité. Découvrez des tenues
+                traditionnelles et raffinées pour toutes vos cérémonies au Sénégal.
             </p>
         </div>
 
@@ -249,7 +242,7 @@
             <h3 class="text-xl font-semibold mb-4">Navigation</h3>
 
             <div class="space-y-3 text-gray-300">
-                <a href="../index.html" class="block hover:text-[#C49A50]">Accueil</a>
+                <a href="index.html" class="block hover:text-[#C49A50]">Accueil</a>
                 <a href="catalogue.html" class="block hover:text-[#C49A50]">Catalogue</a>
                 <a href="a-propos.html" class="block hover:text-[#C49A50]">À propos</a>
                 <a href="contact.html" class="block hover:text-[#C49A50]">Contact</a>
@@ -266,14 +259,14 @@
 
             <p class="text-gray-300 mt-3">
                 <i class="fas fa-envelope text-[#C49A50] mr-2"></i>
-                Contactez notre équipe
+                contact@sunudressing.com
             </p>
         </div>
 
     </div>
 
     <div class="border-t border-gray-700 mt-12 pt-6 text-center text-sm text-gray-400">
-        © 2026 AFRIK STYLE. Tous droits réservés.
+        © 2026 SUNU DRESSING. Tous droits réservés.
     </div>
 </footer>
 
@@ -283,114 +276,371 @@
 
 <script>
 /* =====================================
+   MENU MOBILE
+===================================== */
+
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+if (menuBtn && mobileMenu) {
+    menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+    });
+
+    mobileMenu.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            mobileMenu.classList.add("hidden");
+        });
+    });
+}
+
+
+/* =====================================
    CONFIGURATION WHATSAPP
 ===================================== */
 
-// Remplace ce numéro par le numéro WhatsApp
-// de ton entreprise, avec l'indicatif 221.
 const numeroWhatsApp = "221708479983";
 
 
 /* =====================================
-   DONNÉES DES PRODUITS
+   DONNÉES DES PRODUITS (TENUES SÉNÉGALAISES DISTINCTES)
 ===================================== */
 
 const produits = [
 
     // HOMMES
-    { id: 1, name: "Costume classique noir", category: "homme", price: 15000, occasion: "Mariage", desc: "Costume élégant pour les grandes cérémonies." },
-    { id: 2, name: "Smoking noir prestige", category: "homme", price: 20000, occasion: "Gala", desc: "Smoking raffiné pour une soirée élégante." },
-    { id: 3, name: "Costume bleu marine", category: "homme", price: 17000, occasion: "Réception", desc: "Une coupe élégante et moderne." },
-    { id: 4, name: "Smoking de cérémonie", category: "homme", price: 22000, occasion: "Gala", desc: "Une tenue distinguée pour vos événements." },
-    { id: 5, name: "Costume trois pièces", category: "homme", price: 20000, occasion: "Mariage", desc: "Un ensemble complet et élégant." },
-    { id: 6, name: "Costume élégant beige", category: "homme", price: 16000, occasion: "Réception", desc: "Un style moderne et raffiné." },
-    { id: 7, name: "Smoking noir ajusté", category: "homme", price: 22000, occasion: "Gala", desc: "Une silhouette élégante." },
-    { id: 8, name: "Costume gris cérémonie", category: "homme", price: 18000, occasion: "Mariage", desc: "Un classique revisité." },
-    { id: 9, name: "Costume de réception", category: "homme", price: 17000, occasion: "Réception", desc: "Une tenue adaptée aux grandes occasions." },
-    { id: 33, name: "Smoking moderne", category: "homme", price: 25000, occasion: "Gala", desc: "Une allure remarquable pour vos soirées." },
-    { id: 36, name: "Costume cérémonie premium", category: "homme", price: 25000, occasion: "Mariage", desc: "Un ensemble chic pour les moments importants." },
+    {
+        id: 1,
+        name: "Grand boubou blanc brodé",
+        category: "homme",
+        price: 15000,
+        occasion: "Mariage",
+        desc: "Grand boubou traditionnel trois pièces en bazin blanc brodé pour les grandes cérémonies sénégalaises.",
+        image: "https://afro-elegance.com/cdn/shop/files/boubou-blanc-mariage-senegalais-homme-357_1024x1024.png?v=1747916434"
+    },
+    {
+        id: 2,
+        name: "Grand boubou prestige soirée",
+        category: "homme",
+        price: 20000,
+        occasion: "Gala",
+        desc: "Boubou de soirée en bazin riche avec broderies fines et finitions soignées.",
+        image: "https://ileycom.sn/cdn/shop/files/nps4qa0euxl-1782241324096-1_eeb2e5b8-b81f-4f0f-a66c-cf2ec450c9c8.jpg?v=1782338533"
+    },
+    {
+        id: 3,
+        name: "Grand boubou royal brodé or",
+        category: "homme",
+        price: 22000,
+        occasion: "Gala",
+        desc: "Ensemble trois pièces crème et or aux motifs traditionnels brodés à la main.",
+        image: "https://dupsies.com/cdn/shop/files/oladele-agbada-embroidered-detail.png?v=1781089787"
+    },
+    {
+        id: 4,
+        name: "Ensemble trois pièces bazin",
+        category: "homme",
+        price: 18000,
+        occasion: "Réception",
+        desc: "Tenue traditionnelle sénégalaise en bazin amidonné pour mariages et baptêmes.",
+        image: "https://i.etsystatic.com/17779563/r/il/1ff250/5949512969/il_fullxfull.5949512969_b4ud.jpg"
+    },
+    {
+        id: 5,
+        name: "Grand boubou traditionnel",
+        category: "homme",
+        price: 20000,
+        occasion: "Mariage",
+        desc: "Un ensemble complet en bazin riche pour vos cérémonies au Sénégal.",
+        image: "https://afro-elegance.com/cdn/shop/files/boubou-blanc-mariage-senegalais-homme-357_1024x1024.png?v=1747916434"
+    },
+    {
+        id: 6,
+        name: "Ensemble élégant beige",
+        category: "homme",
+        price: 16000,
+        occasion: "Réception",
+        desc: "Un style sénégalais moderne et raffiné adapté aux réceptions.",
+        image: "https://dupsies.com/cdn/shop/files/oladele-agbada-embroidered-detail.png?v=1781089787"
+    },
+    {
+        id: 7,
+        name: "Grand boubou broderie or",
+        category: "homme",
+        price: 22000,
+        occasion: "Gala",
+        desc: "Une silhouette imposante et élégante pour vos grandes soirées.",
+        image: "https://ileycom.sn/cdn/shop/files/nps4qa0euxl-1782241324096-1_eeb2e5b8-b81f-4f0f-a66c-cf2ec450c9c8.jpg?v=1782338533"
+    },
+    {
+        id: 8,
+        name: "Boubou gris perle cérémonie",
+        category: "homme",
+        price: 18000,
+        occasion: "Mariage",
+        desc: "Un classique intemporel de la mode événementielle sénégalaise.",
+        image: "https://i.etsystatic.com/17779563/r/il/1ff250/5949512969/il_fullxfull.5949512969_b4ud.jpg"
+    },
+    {
+        id: 9,
+        name: "Tenue traditionnelle réception",
+        category: "homme",
+        price: 17000,
+        occasion: "Réception",
+        desc: "Une tenue soignée pour vos invitations et cérémonies familiales.",
+        image: "https://afro-elegance.com/cdn/shop/files/boubou-blanc-mariage-senegalais-homme-357_1024x1024.png?v=1747916434"
+    },
+    {
+        id: 33,
+        name: "Grand boubou moderne",
+        category: "homme",
+        price: 25000,
+        occasion: "Gala",
+        desc: "Une allure remarquable pour vos soirées et galas.",
+        image: "https://ileycom.sn/cdn/shop/files/nps4qa0euxl-1782241324096-1_eeb2e5b8-b81f-4f0f-a66c-cf2ec450c9c8.jpg?v=1782338533"
+    },
+    {
+        id: 36,
+        name: "Boubou cérémonie premium",
+        category: "homme",
+        price: 25000,
+        occasion: "Mariage",
+        desc: "Un ensemble chic en bazin pour les moments importants.",
+        image: "https://dupsies.com/cdn/shop/files/oladele-agbada-embroidered-detail.png?v=1781089787"
+    },
 
     // FEMMES
-    { id: 10, name: "Robe de soirée élégante", category: "femme", price: 18000, occasion: "Soirée", desc: "Une robe élégante pour vos soirées." },
-    { id: 11, name: "Robe de gala longue", category: "femme", price: 25000, occasion: "Gala", desc: "Une silhouette raffinée et féminine." },
-    { id: 12, name: "Robe de réception", category: "femme", price: 20000, occasion: "Réception", desc: "Une tenue chic pour vos invitations." },
-    { id: 13, name: "Robe de mariage invitée", category: "femme", price: 22000, occasion: "Mariage", desc: "Une robe distinguée pour les cérémonies." },
-    { id: 14, name: "Robe de soirée moderne", category: "femme", price: 18000, occasion: "Soirée", desc: "Un style moderne et élégant." },
-    { id: 15, name: "Robe longue de gala", category: "femme", price: 25000, occasion: "Gala", desc: "Une robe pensée pour les grandes occasions." },
-    { id: 16, name: "Robe de baptême", category: "femme", price: 17000, occasion: "Baptême", desc: "Une tenue délicate et élégante." },
-    { id: 17, name: "Robe de cérémonie", category: "femme", price: 20000, occasion: "Mariage", desc: "Une robe pour vos moments précieux." },
-    { id: 18, name: "Robe chic de réception", category: "femme", price: 22000, occasion: "Réception", desc: "Une allure sophistiquée." },
-    { id: 34, name: "Robe de soirée prestige", category: "femme", price: 25000, occasion: "Gala", desc: "Une robe élégante pour vous démarquer." },
+    {
+        id: 10,
+        name: "Robe bazin riche brodée",
+        category: "femme",
+        price: 18000,
+        occasion: "Soirée",
+        desc: "Une robe élégante en bazin riche pour vos soirées au Sénégal.",
+        image: "https://cdn.shopify.com/s/files/1/0738/7886/4137/files/meilleur_modele_bazin_riche_femme_5.jpg?v=1794489354"
+    },
+    {
+        id: 11,
+        name: "Robe Getzner longue prestige",
+        category: "femme",
+        price: 25000,
+        occasion: "Gala",
+        desc: "Une silhouette raffinée en bazin Getzner rehaussée de broderies dorées.",
+        image: "https://ileycom.com/wp-content/uploads/2025/12/robe-bazin-getzner-noire-enhanced-1-1766335343722-1.jpg"
+    },
+    {
+        id: 12,
+        name: "Robe taille basse réception",
+        category: "femme",
+        price: 20000,
+        occasion: "Réception",
+        desc: "Coupe taille basse traditionnelle sénégalaise chic pour vos réceptions.",
+        image: "https://cdn.shopify.com/s/files/1/0738/7886/4137/files/meilleur_modele_bazin_riche_femme_5.jpg?v=1794489354"
+    },
+    {
+        id: 13,
+        name: "Tenue de mariage traditionnelle",
+        category: "femme",
+        price: 22000,
+        occasion: "Mariage",
+        desc: "Création nuptiale et festive en bazin brodé avec foulard assorti.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/A_bride_in_a_Senegalese_wedding_dress_made_with_bazin_fabric.jpg"
+    },
+    {
+        id: 14,
+        name: "Robe bazin moderne",
+        category: "femme",
+        price: 18000,
+        occasion: "Soirée",
+        desc: "Un style sénégalais moderne et élégant pour vos soirées.",
+        image: "https://guzangs.com/wp-content/uploads/2025/12/87I1717-scaled.jpg"
+    },
+    {
+        id: 15,
+        name: "Grand boubou femme de gala",
+        category: "femme",
+        price: 25000,
+        occasion: "Gala",
+        desc: "Une tenue majestueuse en bazin pensée pour les grandes occasions.",
+        image: "https://ileycom.com/wp-content/uploads/2025/12/robe-bazin-getzner-noire-enhanced-1-1766335343722-1.jpg"
+    },
+    {
+        id: 16,
+        name: "Tenue de baptême (Nguénte)",
+        category: "femme",
+        price: 17000,
+        occasion: "Baptême",
+        desc: "Une tenue délicate et lumineuse idéale pour un baptême au Sénégal.",
+        image: "https://upload.wikimedia.org/wikipedia/commons/f/f4/A_bride_in_a_Senegalese_wedding_dress_made_with_bazin_fabric.jpg"
+    },
+    {
+        id: 17,
+        name: "Robe brodée de cérémonie",
+        category: "femme",
+        price: 20000,
+        occasion: "Mariage",
+        desc: "Une robe en bazin brodé pour vos moments précieux.",
+        image: "https://cdn.shopify.com/s/files/1/0738/7886/4137/files/meilleur_modele_bazin_riche_femme_5.jpg?v=1794489354"
+    },
+    {
+        id: 18,
+        name: "Ensemble chic de réception",
+        category: "femme",
+        price: 22000,
+        occasion: "Réception",
+        desc: "Une allure sophistiquée inspirée de la couture sénégalaise.",
+        image: "https://guzangs.com/wp-content/uploads/2025/12/87I1717-scaled.jpg"
+    },
+    {
+        id: 34,
+        name: "Robe de soirée Getzner prestige",
+        category: "femme",
+        price: 25000,
+        occasion: "Gala",
+        desc: "Une robe élégante en bazin Getzner pour vous démarquer.",
+        image: "https://ileycom.com/wp-content/uploads/2025/12/robe-bazin-getzner-noire-enhanced-1-1766335343722-1.jpg"
+    },
 
     // COUPLES
-    { id: 19, name: "Ensemble couple élégant", category: "couple", price: 35000, occasion: "Mariage", desc: "Deux tenues coordonnées pour un mariage." },
-    { id: 20, name: "Ensemble couple cérémonie", category: "couple", price: 40000, occasion: "Réception", desc: "Une harmonie de styles pour deux." },
-    { id: 21, name: "Tenues de couple chic", category: "couple", price: 38000, occasion: "Gala", desc: "Un ensemble élégant pour vos soirées." },
-    { id: 22, name: "Ensemble couple mariage", category: "couple", price: 45000, occasion: "Mariage", desc: "Des tenues assorties pour célébrer ensemble." },
-    { id: 23, name: "Look couple réception", category: "couple", price: 35000, occasion: "Réception", desc: "Un duo raffiné pour vos invitations." },
-    { id: 24, name: "Ensemble couple prestige", category: "couple", price: 45000, occasion: "Gala", desc: "Une élégance partagée." },
-    { id: 35, name: "Tenues couple élégantes", category: "couple", price: 40000, occasion: "Mariage", desc: "Un ensemble harmonieux pour deux." },
+    {
+        id: 19,
+        name: "Ensemble couple élégant",
+        category: "couple",
+        price: 35000,
+        occasion: "Mariage",
+        desc: "Deux tenues sénégalaises coordonnées pour célébrer un mariage.",
+        image: "https://cdn.prod.website-files.com/66dd8a79a9ac9cec695e5037/6a709ade3ef98558f5994444_tenues%20couple%20mariage%20afro.png"
+    },
+    {
+        id: 20,
+        name: "Ensemble couple cérémonie",
+        category: "couple",
+        price: 40000,
+        occasion: "Réception",
+        desc: "Une harmonie de styles et de broderies pour deux.",
+        image: "https://asatsuclothing.com/wp-content/uploads/2025/12/InShot_20251230_031816506-1-600x800.jpg"
+    },
+    {
+        id: 21,
+        name: "Tenues de couple bazin chic",
+        category: "couple",
+        price: 38000,
+        occasion: "Gala",
+        desc: "Un ensemble élégant en bazin riche pour vos soirées et galas.",
+        image: "https://i.etsystatic.com/18339637/r/il/aded6a/3740150404/il_570xN.3740150404_rsg6.jpg"
+    },
+    {
+        id: 22,
+        name: "Ensemble couple mariage blanc & or",
+        category: "couple",
+        price: 45000,
+        occasion: "Mariage",
+        desc: "Duo assorti en bazin riche blanc et broderies dorées.",
+        image: "https://asatsuclothing.com/wp-content/uploads/2025/12/InShot_20251230_031816506-1-600x800.jpg"
+    },
+    {
+        id: 23,
+        name: "Look couple réception",
+        category: "couple",
+        price: 35000,
+        occasion: "Réception",
+        desc: "Un duo raffiné pour vos réceptions et cérémonies au Sénégal.",
+        image: "https://cdn.prod.website-files.com/66dd8a79a9ac9cec695e5037/6a709adc071779fc9538a17a_tenue%20color%C3%A9e%20mariage%20afro.png"
+    },
+    {
+        id: 24,
+        name: "Ensemble couple prestige",
+        category: "couple",
+        price: 45000,
+        occasion: "Gala",
+        desc: "Une élégance partagée pour vos grands événements.",
+        image: "https://i.etsystatic.com/18339637/r/il/aded6a/3740150404/il_570xN.3740150404_rsg6.jpg"
+    },
+    {
+        id: 35,
+        name: "Tenues couple traditionnelles",
+        category: "couple",
+        price: 40000,
+        occasion: "Mariage",
+        desc: "Un ensemble harmonieux de tenues traditionnelles pour deux.",
+        image: "https://cdn.prod.website-files.com/66dd8a79a9ac9cec695e5037/6a709ade3ef98558f5994444_tenues%20couple%20mariage%20afro.png"
+    },
 
     // ENFANTS
-    { id: 25, name: "Costume enfant cérémonie", category: "enfant", price: 10000, occasion: "Mariage", desc: "Un costume élégant pour les enfants." },
-    { id: 26, name: "Robe enfant élégante", category: "enfant", price: 9000, occasion: "Baptême", desc: "Une robe délicate pour les cérémonies." },
-    { id: 27, name: "Ensemble enfant chic", category: "enfant", price: 10000, occasion: "Réception", desc: "Une tenue soignée pour les grandes occasions." },
-    { id: 28, name: "Robe enfant de fête", category: "enfant", price: 9000, occasion: "Mariage", desc: "Une robe élégante pour les petites invitées." },
-    { id: 29, name: "Costume enfant premium", category: "enfant", price: 12000, occasion: "Gala", desc: "Un ensemble raffiné pour les jeunes garçons." },
-    { id: 30, name: "Tenue enfant cérémonie", category: "enfant", price: 10000, occasion: "Baptême", desc: "Une tenue adaptée aux cérémonies." },
-    { id: 31, name: "Robe enfant réception", category: "enfant", price: 9000, occasion: "Réception", desc: "Une tenue élégante et confortable." },
-    { id: 32, name: "Ensemble enfant mariage", category: "enfant", price: 12000, occasion: "Mariage", desc: "Un ensemble pour les événements familiaux." }
+    {
+        id: 25,
+        name: "Boubou bazin riche garçon",
+        category: "enfant",
+        price: 10000,
+        occasion: "Mariage",
+        desc: "Grand boubou traditionnel brodé pour garçon lors des fêtes et mariages.",
+        image: "https://afro-elegance.com/cdn/shop/files/boubou-bazin-riche-garcon-680_1024x1024.png?v=1748873295"
+    },
+    {
+        id: 26,
+        name: "Tenue bazin enfant baptême",
+        category: "enfant",
+        price: 9000,
+        occasion: "Baptême",
+        desc: "Une tenue traditionnelle sénégalaise délicate pour les baptêmes.",
+        image: "https://www.africabaie.com/wp-content/uploads/2020/02/16-2.jpg"
+    },
+    {
+        id: 27,
+        name: "Ensemble enfant chic",
+        category: "enfant",
+        price: 10000,
+        occasion: "Réception",
+        desc: "Une tenue soignée pour les grandes occasions familiales.",
+        image: "https://www.dhresource.com/webp/m/0x0/f2/albu/g21/M00/B1/54/rBNaOWGcTbOALLHXAADxq7eJ0BU354.jpg"
+    },
+    {
+        id: 28,
+        name: "Tenue enfant de fête",
+        category: "enfant",
+        price: 9000,
+        occasion: "Mariage",
+        desc: "Une tenue élégante en tissu traditionnel pour les cérémonies.",
+        image: "https://cdn.prod.website-files.com/66dd8a79a9ac9cec695e5037/6a709adc071779fc9538a17a_tenue%20color%C3%A9e%20mariage%20afro.png"
+    },
+    {
+        id: 29,
+        name: "Boubou enfant premium",
+        category: "enfant",
+        price: 12000,
+        occasion: "Gala",
+        desc: "Un ensemble raffiné en bazin brodé pour les jeunes garçons.",
+        image: "https://afro-elegance.com/cdn/shop/files/boubou-bazin-riche-garcon-680_1024x1024.png?v=1748873295"
+    },
+    {
+        id: 30,
+        name: "Tenue enfant cérémonie",
+        category: "enfant",
+        price: 10000,
+        occasion: "Baptême",
+        desc: "Une tenue adaptée aux baptêmes et cérémonies au Sénégal.",
+        image: "https://www.africabaie.com/wp-content/uploads/2020/02/16-2.jpg"
+    },
+    {
+        id: 31,
+        name: "Ensemble enfant réception",
+        category: "enfant",
+        price: 9000,
+        occasion: "Réception",
+        desc: "Une tenue élégante et confortable pour vos réceptions.",
+        image: "https://www.dhresource.com/webp/m/0x0/f2/albu/g21/M00/B1/54/rBNaOWGcTbOALLHXAADxq7eJ0BU354.jpg"
+    },
+    {
+        id: 32,
+        name: "Ensemble enfant mariage",
+        category: "enfant",
+        price: 12000,
+        occasion: "Mariage",
+        desc: "Un ensemble traditionnel pour les événements familiaux.",
+        image: "https://cdn.prod.website-files.com/66dd8a79a9ac9cec695e5037/6a709adc071779fc9538a17a_tenue%20color%C3%A9e%20mariage%20afro.png"
+    }
 
 ];
-
-
-/* =====================================
-   IMAGES DES PRODUITS
-===================================== */
-
-const imagesTenues = {
-
-    femme: [
-        "https://cdn.myikas.com/images/45146295-4e70-4c38-b21d-c3174d28fbe3/407c4499-351a-49b7-a076-152997764486/image_3840.webp",
-        "https://thezks.com/cdn/shop/articles/thezks-36-beden-abiye-elbise-rehberi-kapak_f1be9461-f95c-474f-8d3f-269fde5f03dc.jpg?v=1776419931"
-    ],
-
-    homme: [
-        "https://static.wixstatic.com/media/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png/v1/fill/w_667%2Ch_1000%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/7547d1_891ad605fb1442588253add1be9e5a9f~mv2.png",
-        "https://staglondon.com/cdn/shop/files/2_men_tuxedo_image.png?v=1745951795&width=3200"
-    ],
-
-    couple: [
-        "https://static.wixstatic.com/media/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png/v1/fill/w_980%2Ch_1470%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/4337bf_199ee0a5073f40d18a531dba447c0b6a~mv2.png"
-    ],
-
-    enfant: [
-        "https://cdn.shopify.com/s/files/1/0810/0354/4870/files/four_kids_in_fancy_cloths_for_banner_Canada.jpg?v=1774021994",
-        "https://www.aylinshops.com/cdn/shop/collections/9022a705161ff42b7879d88f1fd6d0e8_2421ed95-d3b5-47ed-9fe9-812f3fd9d3.png?v=1775670996"
-    ]
-
-};
-
-
-/* =====================================
-   ATTRIBUTION DES IMAGES
-===================================== */
-
-const compteurs = {
-    homme: 0,
-    femme: 0,
-    couple: 0,
-    enfant: 0
-};
-
-produits.forEach(produit => {
-    const images = imagesTenues[produit.category];
-    const index = compteurs[produit.category] % images.length;
-
-    produit.image = images[index];
-
-    compteurs[produit.category]++;
-});
 
 
 /* =====================================
@@ -434,7 +684,7 @@ if (!produit) {
 
 } else {
 
-    document.title = produit.name + " | AFRIK STYLE";
+    document.title = produit.name + " | SUNU DRESSING";
 
     const categories = {
         homme: "Tenue homme",
@@ -452,7 +702,7 @@ if (!produit) {
                 <img
                     src="${produit.image}"
                     alt="${produit.name}"
-                    class="product-image w-full h-[450px] md:h-[650px] object-cover"
+                    class="product-image w-full h-[450px] md:h-[650px] object-cover object-top"
                 >
             </div>
 
@@ -460,7 +710,7 @@ if (!produit) {
             <div class="lg:py-8">
 
                 <p class="text-sm uppercase tracking-[3px] gold font-semibold">
-                    AFRIK STYLE COLLECTION
+                    SUNU DRESSING COLLECTION
                 </p>
 
                 <h1 class="text-3xl md:text-5xl font-bold text-[#123B32] mt-5 leading-tight">
@@ -536,7 +786,7 @@ if (!produit) {
     const whatsappBtn = document.getElementById("whatsappReservation");
 
     const message = `
-Bonjour AFRIK STYLE,
+Bonjour SUNU DRESSING,
 
 Je souhaite réserver une tenue depuis votre site.
 
@@ -576,7 +826,7 @@ Merci !
                     <img
                         src="${p.image}"
                         alt="${p.name}"
-                        class="w-full h-72 object-cover"
+                        class="w-full h-72 object-cover object-top"
                     >
                 </a>
 
